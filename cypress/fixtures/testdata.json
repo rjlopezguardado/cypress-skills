@@ -1,0 +1,22 @@
+{
+  "userDeleted": {
+    "name": "Ricardo",
+    "lastName": "Garcia",
+    "deletedEmail": "ricardo@deleted.com",
+    "password": "!Core360",
+    "day": "2",
+    "month": "January",
+    "year": "1990",
+    "company": "Core360",
+    "country": "United States",
+    "address": "11015 Development Way",
+    "city": "Jacksonville",
+    "state": "Florida",
+    "zip": "32220",
+    "phone": "(850) 648-5757"
+  },
+  "loginUser": {
+    "email" : "ricardo@test.com",
+    "password" : "!Core360"
+  }
+}
