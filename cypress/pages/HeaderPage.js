@@ -7,7 +7,8 @@ export class HeaderPage {
         loggedUserLbl: () => cy.get('b'),
         logoutBtn: () => cy.get("i[class='fa fa-lock']"),
         deleteAccountBtn: () => cy.get("i[class='fa fa-trash-o']"),
-        contactUsBtn: () => cy.get("i[class='fa fa-envelope']")
+        contactUsBtn: () => cy.get("i[class='fa fa-envelope']"),
+        homeBtn:()=> cy.contains("button", "APIs list for practice")
     }
 
     clickOn(section) {
@@ -25,4 +26,7 @@ export class HeaderPage {
         this.elements.deleteAccountBtn().click();
     }
 
+    validateHomePage(){
+        this.elements.homeBtn().should('be.visible');
+    }
 }

@@ -3,7 +3,6 @@ export class SignupPage {
         email: () => cy.get('[data-qa="signup-email"]'),
         name: () => cy.get('[data-qa="signup-name"]'),
         titleSignUp: () => cy.get('.signup-form > h2'),
-        titleLogin: () => cy.get('.login-form > h2'),
         titleAccInfo: () => cy.get(".title").contains("Account Information"),
         signupBtn: () => cy.get('[data-qa="signup-button"]'),
         genderRadio: () => cy.get("#id_gender1"),
@@ -29,13 +28,15 @@ export class SignupPage {
         accountCreateBtn:() => cy.get('[data-qa="continue-button"]'),
         titleAccountDeleted:() => cy.get('.title').contains("Account Deleted"),
         accountDeletedBtn:() => cy.get('[data-qa="continue-button"]'),
+
+        signUpError:() =>cy.get('.signup-form p')
     }
 
     assertSignUpFormIsDisplayed(){
         this.elements.titleSignUp().should('be.visible');
     }
-    assertLoginFormIsDisplayed(){
-        this.elements.titleLogin().should('be.visible');
+    validateSignUpError(){
+        this.elements.signUpError().contains("Email Address already exist!").should('be.visible');
     }
     setName(name){
         this.elements.name().type(name);

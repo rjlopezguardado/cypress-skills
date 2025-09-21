@@ -17,6 +17,11 @@
   },
   "loginUser": {
     "email" : "ricardo@test.com",
-    "password" : "!Core360"
+    "password" : "!Core360",
+    "wrongPassword": "Core!"
+  },
+  "contactUsForm": {
+    "subject": "Test Automation",
+    "message": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labor"
   }
 }

@@ -1,4 +1,4 @@
-import {PageManager} from "../pages/PageManager";
+import {PageManager} from "../pages/PageManager/PageManager";
 
 describe('Sign Up', () => {
     const pm = new PageManager()
@@ -29,6 +29,14 @@ describe('Sign Up', () => {
         pm.headerPageObject().assertLoggedUserIs(pm.testData().userDeleted.name+" "+ pm.testData().userDeleted.lastName)
         pm.headerPageObject().clickOnDeleteAccount('Logout')
         pm.signupPageObject().assertAccountDeleted()
+    })
+
+    it('should show validation error when sign up with incorrect email', () => {
+        pm.signupPageObject().setEmail(pm.testData().loginUser.email)
+        pm.signupPageObject().setName(pm.testData().userDeleted.name+" "+ pm.testData().userDeleted.lastName)
+        pm.signupPageObject().clickOnSignUp()
+        pm.signupPageObject().validateSignUpError()
+
     })
 
 })
