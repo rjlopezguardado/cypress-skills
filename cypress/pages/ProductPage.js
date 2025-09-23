@@ -28,4 +28,7 @@ export class ProductPage {
         //Validate that the product is displayed
         this.elements.productList().contains(productName).should('be.visible');
     }
+    clickAddtoCart(){
+        this.elements.productInfo().contains("button","Add to cart").click();
+    }
 }

@@ -16,12 +16,19 @@
     "phone": "(850) 648-5757"
   },
   "loginUser": {
-    "email" : "ricardo@test.com",
-    "password" : "!Core360",
+    "email" : "ricardo@gmail.com",
+    "password" : "Core360",
     "wrongPassword": "Core!"
   },
   "contactUsForm": {
     "subject": "Test Automation",
     "message": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labor"
+  },
+  "paymentDetails": {
+    "nameOnCard": "Ricardo Garcia",
+    "cardNumber": "4111111111111111",
+    "cvc": "123",
+    "expirationMonth": "12",
+    "expirationYear": "2025" 
   }
 }

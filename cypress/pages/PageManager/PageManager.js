@@ -6,6 +6,7 @@ import {TestCasesPage} from "../TestCasesPage";
 import {ProductPage} from "../ProductPage";
 import {HomePage} from "../HomePage";
 import {CartPage} from "../CartPage";
+import {CheckoutPage} from '../CheckoutPage';
 const UserData = require('../../fixtures/userData.json');
 const ProductData = require('../../fixtures/productsData.json');
 
@@ -19,6 +20,7 @@ export class PageManager {
         this.productPageObject = new ProductPage();
         this.homePageObject = new HomePage();
         this.cartPageObject = new CartPage();
+        this.checkoutPageObject = new CheckoutPage();
         this.data ={
             userData: UserData,
             productData: ProductData
