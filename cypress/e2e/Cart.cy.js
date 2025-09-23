@@ -75,7 +75,7 @@ describe("Cart regression tests",()=>{
         pm.headerPageObject.clickOnDeleteAccount('Logout')
         pm.signupPageObject.assertAccountDeleted()
     })
-    it("TC15 - Place Order: Login before Checkout",()=>{
+    it("TC15 - Place Order: Register before Checkout",()=>{
         pm.headerPageObject.clickOn(' Signup / Login')
         pm.signupPageObject.assertSignUpFormIsDisplayed()
         pm.signupPageObject.setEmail(pm.data.userData.userDeleted.deletedEmail)
