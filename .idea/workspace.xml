@@ -4,26 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="54a0d767-219c-4a9d-af4c-752072dca4bb" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/cypress/e2e/Cart.cy.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cypress/e2e/Home.cy.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cypress/fixtures/productsData.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cypress/pages/CartPage.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/cypress/pages/HomePage.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/e2e/Header.cy.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/e2e/Header.cy.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/e2e/Login.cy.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/e2e/Login.cy.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/e2e/Products.cy.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/e2e/Products.cy.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/e2e/Signup.cy.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/e2e/Signup.cy.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/fixtures/testdata.json" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/fixtures/userData.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/pages/BaseActions/BaseActions.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/support/BaseActions.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/pages/ContactUsPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/pages/ContactUsPage.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/pages/HeaderPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/pages/HeaderPage.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/pages/PageManager/PageManager.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/pages/PageManager/PageManager.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/pages/ProductPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/pages/ProductPage.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cypress/pages/TestCasesPage.js" beforeDir="false" afterPath="$PROJECT_DIR$/cypress/pages/TestCasesPage.js" afterDir="false" />
-    </list>
+    <list default="true" id="54a0d767-219c-4a9d-af4c-752072dca4bb" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -143,7 +124,7 @@
       <workItem from="1758486793970" duration="7181000" />
       <workItem from="1758498598784" duration="3421000" />
       <workItem from="1758510869969" duration="12306000" />
-      <workItem from="1758638622144" duration="7131000" />
+      <workItem from="1758638622144" duration="7431000" />
     </task>
     <servers />
   </component>
