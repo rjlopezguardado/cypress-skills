@@ -1,4 +1,4 @@
-import { BaseActions } from './BaseActions/BaseActions';
+import { BaseActions } from '../support/BaseActions';
 
 export class TestCasesPage  {
     elements = {

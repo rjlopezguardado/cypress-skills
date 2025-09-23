@@ -4,28 +4,24 @@ import {LoginPage} from "../LoginPage";
 import {ContactUsPage} from "../ContactUsPage";
 import {TestCasesPage} from "../TestCasesPage";
 import {ProductPage} from "../ProductPage";
-const TestingData = require('../../fixtures/testdata.json');
+import {HomePage} from "../HomePage";
+import {CartPage} from "../CartPage";
+const UserData = require('../../fixtures/userData.json');
+const ProductData = require('../../fixtures/productsData.json');
 
 export class PageManager {
-
-    headerPageObject(){
-        return new HeaderPage();
+    constructor(){
+        this.headerPageObject = new HeaderPage();
+        this.signupPageObject = new SignupPage();
+        this.loginPageObject = new LoginPage();
+        this.contactUsPageObject = new ContactUsPage();
+        this.testCasePageObject = new TestCasesPage();
+        this.productPageObject = new ProductPage();
+        this.homePageObject = new HomePage();
+        this.cartPageObject = new CartPage();
+        this.data ={
+            userData: UserData,
+            productData: ProductData
+        }
     }
-    signupPageObject(){
-        return new SignupPage();
-    }
-    loginPageObject(){
-        return new LoginPage();
-    }
-    contactUsPageObject(){
-        return new ContactUsPage();
-    }
-    testCasePageObject(){
-        return new TestCasesPage();
-    }
-    productPageObject(){
-        return new ProductPage();
-    }
-    testData(){
-    return TestingData;}
 }

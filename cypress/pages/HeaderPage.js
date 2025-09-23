@@ -2,7 +2,7 @@ export class HeaderPage {
 
     elements = {
         header: () => cy.get('.nav'),
-        homeLogo: () => cy.get("[class='logo pull-left']"),
+        homeLogo: () => cy.get(".logo"),
         loginBtn: () => cy.get("[class='fa fa-lock']"),
         loggedUserLbl: () => cy.get('b'),
         logoutBtn: () => cy.get("i[class='fa fa-lock']"),
@@ -14,9 +14,6 @@ export class HeaderPage {
     clickOn(section) {
         this.elements.header().contains(section).click();
     }
-    assertLogoIsVisible() {
-        this.elements.homeLogo().should('be.visible');
-    }
 
     assertLoggedUserIs(name) {
         this.elements.loggedUserLbl().should('have.text', name, { timeout: 8000 });
@@ -27,6 +24,6 @@ export class HeaderPage {
     }
 
     validateHomePage(){
-        this.elements.homeBtn().should('be.visible');
+        this.elements.homeLogo().should('be.visible');
     }
 }

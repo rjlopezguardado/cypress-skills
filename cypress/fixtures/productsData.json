@@ -1,0 +1,14 @@
+{
+  "products_1": {
+    "price": "Rs. 500",
+    "name": "Blue Top"
+  },
+  "products_2": {
+    "price": "Rs. 400",
+    "name": "Men Tshirt"
+  },
+  "products": [
+    {"price": "Rs. 500"},
+    {"price": "Rs. 600"}
+  ]
+}
